@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.kingdanmm97.dmbimvr",
+      "sha256_cert_fingerprints": [
+        "0A:5B:4C:25:6E:21:8D:0F:2F:F8:FC:AA:7C:80:74:3A:4A:E6:04:8F:B5:F6:A3:89:E9:59:A8:20:11:48:4E:A2"
+      ]
+    }
+  }
+]
